@@ -1,5 +1,9 @@
 def add(a,b):
-    return a + b #Add two numbers
+<<<<<<< HEAD
+    return a + b 
+=======
+    return b + a
+>>>>>>> feature/conflict
 
 def subtract(a, b):
     return a - b
